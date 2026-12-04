@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { HeartIcon } from "./HeartIcon";
 import { Keypad } from "./Keypad";
 
-const CORRECT_PASSCODE = "000000";
+const CORRECT_PASSCODE = "676767";
 const PASSCODE_LENGTH = 6;
 const SHAKE_RESET_MS = 600;
 
